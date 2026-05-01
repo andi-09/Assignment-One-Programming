@@ -7,3 +7,4 @@ try:
     print("Average score: ", average)
 except ValueError:
     print("Invalid input. Please enter a valid number.")
+    
